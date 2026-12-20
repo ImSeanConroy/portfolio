@@ -14,7 +14,7 @@ const Card = ({
   isPriority?: boolean;
 }) => {
   const content = (
-    <div className="relative h-[500px] rounded-lg overflow-hidden bg-zinc-100 dark:bg-zinc-800">
+    <div className="relative h-[400px] md:h-[500px] rounded-lg overflow-hidden bg-zinc-100 dark:bg-zinc-800">
       <Image
         src={imageSrc}
         alt="Showcase Image"

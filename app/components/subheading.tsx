@@ -32,7 +32,7 @@ const SubheadingRotator = () => {
         key={index}
         aria-live="polite"
         aria-atomic="true"
-        className="text-sm sm:text-base md:text-xl font-bold tracking-tight leading-tight flex flex-wrap justify-center gap-x-1"
+        className="text-base sm:text-base md:text-xl font-bold tracking-tight leading-tight flex flex-wrap justify-center gap-x-1"
       >
         {words.map((word, i) => (
           <span
