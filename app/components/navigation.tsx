@@ -8,7 +8,7 @@ import { SOCIAL_LINKS } from "@/app/constants/social-links";
 const Navigation = () => {
   return (
     <div className="flex justify-between px-6 py-3">
-      <SocialButton href="/" icon={BsTerminalFill} ariaLabel="" />
+      <SocialButton href="/" icon={BsTerminalFill} ariaLabel="Home" />
       <div className="flex gap-x-2 font-mono text-sm text-foreground/80">
         {SOCIAL_LINKS.map(({ href, icon, ariaLabel }) => (
           <SocialButton

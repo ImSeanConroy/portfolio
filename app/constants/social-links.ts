@@ -1,11 +1,6 @@
-import { BsFillSendFill, BsInstagram, BsTwitterX, BsGithub, BsLinkedin, BsSubstack } from "react-icons/bs";
+import { BsTwitterX, BsGithub, BsLinkedin, BsSubstack } from "react-icons/bs";
 
 export const SOCIAL_LINKS = [
-  // {
-  //   href: "mailto:imseanconroy@gmail.com",
-  //   icon: BsFillSendFill,
-  //   ariaLabel: "Email Sean Conroy",
-  // },
   {
     href: "https://github.com/ImSeanConroy",
     icon: BsGithub,
@@ -26,9 +21,4 @@ export const SOCIAL_LINKS = [
     icon: BsTwitterX,
     ariaLabel: "X/Twitter profile",
   },
-  // {
-  //   href: "https://instagram.com/ImSeanConroy",
-  //   icon: BsInstagram,
-  //   ariaLabel: "Instagram profile",
-  // },
 ] as const;
