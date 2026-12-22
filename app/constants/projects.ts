@@ -12,6 +12,17 @@ export type Project = {
 
 export const PROJECTS: Project[] = [
   {
+    title: "Armstong Control Dashboard",
+    tagline: "Full-stack control platform for the PAROL6 6-axis robot arm.",
+    status: "Ongoing",
+    href: "https://github.com/ImSeanConroy/armstrong",
+    image: {
+      src: "/projects/parol.png",
+      alt: "White PAROL6 desktop robot arm reaching over a laptop",
+    },
+    width: 800,
+  },
+  {
     title: "Headlines",
     tagline: "A daily AI-generated global news briefing on serverless AWS.",
     status: "Complete",
@@ -54,16 +65,5 @@ export const PROJECTS: Project[] = [
       alt: "Tilted iPhone on a grey and blue background",
     },
     width: 400,
-  },
-  {
-    title: "PAROL6 Control Dashboard",
-    tagline: "A dashboard for controlling a 3D-printed 6-axis robot arm.",
-    status: "Ongoing",
-    href: "https://github.com/ImSeanConroy/PAROL6-Desktop-robot-arm",
-    image: {
-      src: "/projects/parol.png",
-      alt: "White PAROL6 desktop robot arm reaching over a laptop",
-    },
-    width: 800,
   },
 ];

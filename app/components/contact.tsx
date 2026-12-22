@@ -26,10 +26,10 @@ const Contact = () => {
           <BsFillSendFill className="size-4" aria-hidden />
           {CONTACT.email}
         </a>
-        {/* <a href={CONTACT.cvHref} download className={pillClass}>
+        <a href={CONTACT.cvHref} download className={pillClass}>
           <BsFileEarmarkArrowDownFill className="size-4" aria-hidden />
           Download CV
-        </a> */}
+        </a>
       </div>
     </section>
   );
