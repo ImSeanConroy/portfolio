@@ -12,7 +12,7 @@ export type Project = {
 
 export const PROJECTS: Project[] = [
   {
-    title: "Armstong Control Dashboard",
+    title: "Armstrong Control Platform",
     tagline: "Full-stack control platform for the PAROL6 6-axis robot arm.",
     status: "Ongoing",
     href: "https://github.com/ImSeanConroy/armstrong",
